@@ -1,0 +1,101 @@
+{
+  "name": "Jordan Rivera",
+  "contact": [
+    {
+      "text": "(555) 010-0199"
+    },
+    {
+      "text": "jordan.rivera@example.com",
+      "url": "mailto:jordan.rivera@example.com"
+    },
+    {
+      "text": "LinkedIn",
+      "url": "https://www.linkedin.com/"
+    },
+    {
+      "text": "Chicago, IL"
+    }
+  ],
+  "experience": [
+    {
+      "company": "Northwind Bank",
+      "dates": "Mar 2023 – Present",
+      "title": "Senior Data Analyst",
+      "location": "Chicago, IL",
+      "groups": [
+        {
+          "heading": "Card Lifecycle Analytics: lifted activation on 1.4M reissued cards",
+          "bullets": [
+            "Cut card-activation drop-off 12% across 1.4M reissued cards by redesigning the activation email sequence with A/B and holdout tests",
+            "Grew 90-day spend 6% among reactivated customers by building propensity segments in SQL and Python and targeting the top three deciles",
+            "Reduced weekly reporting time from 6 hours to 30 minutes by automating Snowflake pipelines and a Tableau dashboard for 4 product teams",
+            "Sized $3.2M in annual revenue opportunity by modeling spend lift from early reissue campaigns and presenting results to senior leadership"
+          ]
+        },
+        {
+          "heading": "Disputes and Fraud: lowered dispute handling cost across 40K monthly cases",
+          "bullets": [
+            "Lowered average dispute handle time 18% by analyzing intake reasons and recommending a guided intake flow adopted by operations",
+            "Flagged first-party fraud patterns worth $450K a year by building rules from transaction, device and dispute history data",
+            "Partnered with product, legal and operations to define dispute KPIs, now tracked monthly for 40K cases",
+            "Built a weekly chargeback-loss monitor in SQL that caught a merchant fraud spike two weeks earlier than the prior process"
+          ]
+        }
+      ]
+    },
+    {
+      "company": "Contoso Retail",
+      "dates": "Jul 2019 – Feb 2023",
+      "title": "Data Analyst",
+      "location": "Dallas, TX",
+      "groups": [
+        {
+          "heading": "Marketing Analytics: raised campaign ROI for a 2M-member loyalty program",
+          "bullets": [
+            "Raised email campaign ROI 22% by building RFM segments and testing offers across a 2M-member loyalty base",
+            "Improved demand forecast accuracy from 78% to 89% by moving weekly forecasts to gradient-boosted models in Python",
+            "Saved 300 analyst hours a year by replacing manual Excel reports with scheduled SQL jobs and self-serve Tableau views",
+            "Trained 8 analysts on SQL window functions and experiment design through a monthly internal workshop",
+            "Cut stockouts 9% across 120 stores by flagging slow-moving SKUs in a weekly replenishment report for category managers"
+          ]
+        }
+      ]
+    },
+    {
+      "company": "Fabrikam Health",
+      "dates": "Jun 2018 – Aug 2018",
+      "title": "Data Analytics Intern",
+      "location": "Houston, TX",
+      "groups": [
+        {
+          "heading": "Operations Analytics: shortened patient wait times at 3 clinics",
+          "bullets": [
+            "Shortened average patient wait time 15% at 3 clinics by analyzing 50K appointment records and recommending new scheduling blocks",
+            "Built a Python data-quality check that caught 1,200 duplicate patient records before monthly reporting"
+          ]
+        }
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "label": "Expertise",
+      "text": "A/B testing, customer segmentation, propensity modeling, forecasting, KPI design, fraud and dispute analytics"
+    },
+    {
+      "label": "Tools",
+      "text": "SQL, Python (pandas, scikit-learn), Snowflake, Tableau, Excel, Git"
+    }
+  ],
+  "education": [
+    {
+      "degree": "Master of Science in Data Science - State University",
+      "date": "May 2019"
+    },
+    {
+      "degree": "Bachelor of Technology in Engineering - City Institute of Technology",
+      "date": "May 2017"
+    }
+  ],
+  "summary": "Senior Data Analyst with 6+ years in banking and retail analytics, turning card, dispute and campaign data into measurable revenue and cost wins through experimentation, segmentation and automated reporting."
+}
