@@ -96,6 +96,10 @@ xyz-resume-builder/
 
 **Can I use it for a career change?** Yes. The research phase shows which must-have skills you already have and which to build, and the bullets highlight transferable results.
 
+## Used this? Tell me how it went
+
+Star the repo or [leave quick feedback](https://github.com/AzharMadani/xyz-resume-builder/issues/new?title=Feedback%3A%20): what role you used it for, what worked and what didn't. Feedback is public, so please don't paste your resume or contact details.
+
 ## Contributing
 
 Issues and pull requests are welcome, especially new bullet templates for other fields, layout improvements, and test cases for the PDF builder.
